@@ -1,1 +1,0 @@
-mongodb+srv://ishansayim7_db_user:dCicPn8vmcS0pELU@cluster0.xu7guys.mongodb.net/?appName=Cluster0
